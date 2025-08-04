@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Property Details - Villa</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #fff;
+      padding: 20px 50px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+    }
+
+    .button {
+      background-color: #ff5722;
+      padding: 10px 20px;
+      color: #fff;
+      border-radius: 20px;
+      text-decoration: none;
+    }
+
+    .container {
+      padding: 50px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .left-box,
+    .image-box,
+    .right-box {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      flex: 1 1 300px;
+      min-width: 280px;
+    }
+
+    .image-box img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    .left-box div,
+    .right-box p {
+      margin-bottom: 15px;
+    }
+
+    .highlight {
+      font-weight: bold;
+      color: #000;
+    }
+
+    .cta {
+      display: inline-block;
+      background-color: #000;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 30px;
+      margin-top: 20px;
+      text-decoration: none;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      background-color: #fff;
+      margin-top: 40px;
+    }
+
+    @media screen and (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      .container {
+        padding: 30px 15px;
+        flex-direction: column;
+      }
+
+      .left-box,
+      .image-box,
+      .right-box {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>VILLA</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="properties.html">Properties</a>
+      <a href="property-details.html">Property Details</a>
+      <a href="contactus.html">Contact Us</a>
+      <a href="#" class="button">Schedule a visit</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="left-box">
+      <div>Total Flat Space <span class="highlight">185 m2</span></div>
+      <div>Floor number <span class="highlight">26th</span></div>
+      <div>Number of rooms <span class="highlight">4</span></div>
+      <div>Parking Available <span class="highlight">Yes</span></div>
+      <div>Payment Process <span class="highlight">Bank</span></div>
+    </div>
+
+    <div class="image-box">
+      <img src="https://e7.pngegg.com/pngimages/440/731/png-clipart-living-room-interior-table-living-room-couch-dining-room-table-angle-kitchen-thumbnail.png" alt="Living Room">
+    </div>
+
+    <div class="right-box">
+      <h3>Extra Info About Property</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, do eiusmod tempor pack incididunt ut labore et dolore magna aliqua quised ipsum suspendisse.</p>
+      <p>When you need free CSS templates, you can simply type TemplateMo in any search engine website. In addition, you can type TemplateMo Portfolio, TemplateMo One Page Layouts, etc.</p>
+      <a href="#" class="cta"><i class="fa fa-calendar"></i>Schedule a visit</a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Copyright © 2048 Villa Agency Co., Ltd. All rights reserved. Design: TemplateMo</p>
+  </footer>
+</body>
+
+</html>
